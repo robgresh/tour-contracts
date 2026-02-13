@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Compensation Worksheet Template</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="site-wrap">
+    <header class="hero">
+      <h1>Tour Compensation Worksheet (Template)</h1>
+      <p>Use one copy per team member to model the transition from legacy pay to monthly compensation.</p>
+    </header>
+    <nav class="top-nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="executive-proposal.html">Executive Proposal</a>
+      <a href="compensation-worksheet-template.html">Worksheet</a>
+      <a href="term-sheet-template.html">Term Sheet</a>
+      <a href="contract-amendment-template.html">Amendment</a>
+      <a href="manager-rollout-script.html">Manager Script</a>
+      <a href="prefilled-example-package.html">Example Package</a>
+      <a href="../01-compensation-worksheet-template.md">Source MD</a>
+    </nav>
+
+    <section class="section">
+      <h2>Inputs</h2>
+      <ul>
+        <li>Team member name: <code>[NAME]</code></li>
+        <li>Legacy per-show rate (<code>PS</code>): <code>$[PS]</code></li>
+        <li>Legacy non-show hourly rate (<code>HR</code>): <code>$[HR]</code></li>
+        <li>Remaining show count: <code>22</code></li>
+        <li>Estimated non-show hours (tour total): <code>10</code></li>
+        <li>Months remaining on tour: <code>3</code></li>
+        <li>Stability premium: <code>[5% to 10%]</code></li>
+        <li>Proposed completion bonus: <code>$[BONUS]</code> or <code>[X% of base]</code></li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>Calculations</h2>
+      <pre>Expected Tour Pay = (PS x 22) + (HR x 10)
+
+Monthly Base (before premium) = Expected Tour Pay / 3
+
+Proposed Monthly Base = Monthly Base x (1 + premium)</pre>
+    </section>
+
+    <section class="section">
+      <h2>Overage Rules</h2>
+      <ul>
+        <li>Extra show rate for shows above 22: <code>$[EXTRA_SHOW_RATE]</code> per show</li>
+        <li>Extra non-show hourly rate for hours above 10: <code>$[EXTRA_HOURLY_RATE]</code> per hour</li>
+        <li>Legally required overtime or penalties: paid in addition as required by law</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>Earnings Protection (True-Up)</h2>
+      <p>At end of term, compare:</p>
+      <pre>A = Total gross paid under monthly model
+B = (Actual shows x legacy per-show rate) + (Actual non-show hours x legacy hourly rate)</pre>
+      <p>If <code>A &lt; B</code>, pay <code>B - A</code> within <code>10</code> business days.</p>
+    </section>
+
+    <section class="section">
+      <h2>Approval Check</h2>
+      <ul>
+        <li>Finance approved: <code>[YES/NO]</code></li>
+        <li>Ops approved: <code>[YES/NO]</code></li>
+        <li>Legal review completed: <code>[YES/NO]</code></li>
+        <li>Team member accepted: <code>[YES/NO]</code></li>
+      </ul>
+    </section>
+  </div>
+</body>
+</html>
+

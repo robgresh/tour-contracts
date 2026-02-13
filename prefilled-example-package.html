@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pre-Filled Example Package</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="site-wrap">
+    <header class="hero">
+      <h1>Pre-Filled Example Package (Sample Numbers)</h1>
+      <p>Sample values only. Replace with real rates for production use.</p>
+    </header>
+    <nav class="top-nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="executive-proposal.html">Executive Proposal</a>
+      <a href="compensation-worksheet-template.html">Worksheet</a>
+      <a href="term-sheet-template.html">Term Sheet</a>
+      <a href="contract-amendment-template.html">Amendment</a>
+      <a href="manager-rollout-script.html">Manager Script</a>
+      <a href="prefilled-example-package.html">Example Package</a>
+      <a href="../05-prefilled-example-package.md">Source MD</a>
+    </nav>
+
+    <section class="section">
+      <h2>Example Inputs</h2>
+      <ul>
+        <li>Legacy per-show rate (<code>PS</code>): <code>$400</code></li>
+        <li>Legacy non-show hourly rate (<code>HR</code>): <code>$30</code></li>
+        <li>Remaining shows: <code>22</code></li>
+        <li>Estimated non-show hours: <code>10</code></li>
+        <li>Remaining months: <code>3</code></li>
+        <li>Stability premium: <code>7%</code></li>
+        <li>Completion bonus example: <code>$500</code></li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>Example Calculations</h2>
+      <pre>Expected Tour Pay = (400 x 22) + (30 x 10)
+                  = 8,800 + 300
+                  = 9,100
+
+Monthly Base (before premium) = 9,100 / 3
+                              = 3,033.33
+
+Proposed Monthly Base = 3,033.33 x 1.07
+                      = 3,245.66
+Rounded Monthly Base  = $3,246.00</pre>
+    </section>
+
+    <section class="section">
+      <h2>Example Overage Settings</h2>
+      <ul>
+        <li>Extra show rate: <code>$440</code> per show (1.10 x legacy show rate)</li>
+        <li>Extra non-show hourly rate: <code>$30</code> per hour above included hours</li>
+        <li>True-up: compare monthly model vs legacy model on actuals; pay difference if monthly is lower</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>Example Term Sheet Snapshot</h2>
+      <ul>
+        <li>Monthly base wage: <code>$3,246.00</code> gross per month</li>
+        <li>Included scope: <code>22</code> shows and <code>10</code> non-show hours over term</li>
+        <li>Overage: <code>$440/show</code> beyond 22 and <code>$30/hour</code> beyond 10 non-show hours</li>
+        <li>Completion bonus: <code>$500</code></li>
+        <li>True-up window: payment within <code>10</code> business days after term end</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>Example Amendment Values to Drop In</h2>
+      <ul>
+        <li><code>[MONTHLY_BASE]</code>: <code>$3,246.00</code></li>
+        <li><code>[EXTRA_SHOW_RATE]</code>: <code>$440.00</code></li>
+        <li><code>[EXTRA_HOURLY_RATE]</code>: <code>$30.00</code></li>
+        <li><code>[BONUS_AMOUNT]</code>: <code>$500.00</code></li>
+        <li><code>[EFFECTIVE DATE]</code>: <code>[INSERT DATE]</code></li>
+        <li><code>[END DATE]</code>: <code>[INSERT DATE]</code></li>
+        <li><code>[STATE]</code>: <code>[INSERT STATE]</code></li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>Quick Manager Script (Example Numbers)</h2>
+      <blockquote>
+        For the final 3 months, your pay moves to a monthly base of <code>$3,246</code> gross. This includes the planned
+        22 shows plus about 10 non-show hours. If we exceed that, you get <code>$440</code> per additional show and
+        <code>$30</code> per additional non-show hour. At the end, we true-up to make sure you are not below what legacy
+        terms would have paid, and we include a <code>$500</code> completion bonus if you finish the term in good standing.
+      </blockquote>
+    </section>
+  </div>
+</body>
+</html>
+
